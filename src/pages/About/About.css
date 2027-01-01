@@ -1,4 +1,3 @@
-
 /* ABOUT PAGE */
 
 .about-page {
@@ -178,6 +177,11 @@
   text-align: center;
   border-bottom: 1px solid #eae8e1;
 }
+.editorial-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
 .editorial-content h2 {
   margin-top: 30px;
@@ -192,6 +196,8 @@
   color: #89877e;
   font-size: 13px;
   line-height: 2;
+  text-align: center;
+  
 }
 
 .about-cta {
