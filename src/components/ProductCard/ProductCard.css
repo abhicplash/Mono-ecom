@@ -1,0 +1,177 @@
+
+.product-card {
+  min-width: 0;
+  cursor: pointer;
+}
+
+/* Image */
+
+.image-wrapper {
+  height: 360px;
+  background: #eeede7;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-wrapper img {
+  width: 82%;
+  height: 82%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.product-card:hover .image-wrapper img {
+  transform: scale(1.08);
+}
+
+.product-number {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #858378;
+}
+
+/* Explore */
+
+.quick-view {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  border: none;
+  padding: 16px 22px;
+  background: #252522;
+  color: #fff;
+  font-family: inherit;
+  font-size: 10px;
+  letter-spacing: 1px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.quick-view span {
+  margin-left: 12px;
+}
+
+.product-card:hover .quick-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Product Details */
+
+.product-details {
+  padding-top: 20px;
+}
+
+.product-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #99978e;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+
+.product-details h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 400;
+  margin: 13px 0 20px;
+  color: #33332e;
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #e7e5dd;
+  padding-top: 15px;
+}
+
+.price {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.view-label {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #929477;
+}
+
+/* Add To Cart */
+
+.add-cart-btn {
+  width: 100%;
+  height: 46px;
+  margin-top: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  background: transparent;
+  border: 1px solid #929477;
+  color: #777b5b;
+
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-cart-btn:hover {
+  background: #252522;
+  border-color: #252522;
+  color: #fff;
+}
+
+.add-cart-btn:active {
+  transform: scale(0.98);
+}
+
+.add-cart-btn.added {
+  background: #929477;
+  border-color: #929477;
+  color: #fff;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .image-wrapper {
+    height: 300px;
+  }
+}
+
+@media (max-width: 600px) {
+  .image-wrapper {
+    height: 350px;
+  }
+
+  .quick-view {
+    opacity: 1;
+    transform: none;
+  }
+
+  .product-details h3 {
+    font-size: 19px;
+  }
+
+  .add-cart-btn {
+    height: 44px;
+    font-size: 9px;
+  }
+}

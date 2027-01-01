@@ -1,0 +1,46 @@
+.product-card {
+  cursor: pointer;
+}
+
+/* Add to Cart Button */
+
+.add-cart-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  background: transparent;
+  border: 1px solid #929477;
+  color: #777b5b;
+
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-cart-btn:hover {
+  background: #292923;
+  border-color: #292923;
+  color: #fff;
+}
+
+.add-cart-btn:active {
+  transform: scale(0.98);
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .add-cart-btn {
+    padding: 11px;
+    font-size: 9px;
+    margin-top: 14px;
+  }
+}

@@ -1,0 +1,38 @@
+
+.store-footer {
+  padding: 50px 8%;
+  border-top: 1px solid #eae8e1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.store-footer .brand {
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+
+.store-footer .brand span {
+  color: #929477;
+}
+
+.store-footer p {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  color: #929477;
+}
+
+.store-footer > span {
+  color: #99978e;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 600px) {
+  .store-footer {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+}
